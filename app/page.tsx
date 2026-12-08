@@ -10,7 +10,7 @@ export default function Home() {
         already own, inspired by your Pinterest boards.
       </p>
       <a href="/privacy" className="underline">Privacy policy</a>
-      <p className="text-sm opacity-70">Contact: EL_TEU_CORREU+tria@gmail.com</p>
+      <p className="text-sm opacity-70">Contact: esantaularia23+tria@gmail.com</p>
     </main>
   );
 }
